@@ -1,2 +1,1 @@
-# CRUD
-Python | Streamlit | Sqlite3 
+# projeto_crud_1
